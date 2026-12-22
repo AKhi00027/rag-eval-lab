@@ -1,0 +1,31 @@
+name: Retrieval and citation checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test ranking, citations and the saved report
+        run: python3 -B -m unittest discover -s . -v
+      - name: Show this commit's results in the job summary
+        shell: bash
+        run: |
+          base="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_SHA"
+          python3 run.py | sed -E "s#\\(([A-Za-z]+\\.(json|md))\\)#($base/\\1)#g" >> "$GITHUB_STEP_SUMMARY"

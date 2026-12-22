@@ -1,0 +1,42 @@
+{
+  "hold": {
+    "title": "Pickup window",
+    "text": "We hold a reservation at the store for 24 hours after the pickup notice."
+  },
+  "id": {
+    "title": "Pickup identification",
+    "text": "Show a government photo ID when collecting a camera."
+  },
+  "cancel": {
+    "title": "Booking cancellation",
+    "text": "Cancel at least 12 hours before pickup to avoid a cancellation fee."
+  },
+  "refund": {
+    "title": "Booking refund",
+    "text": "A refund for a cancelled booking reaches the original payment card within seven business days."
+  },
+  "deposit": {
+    "title": "Security deposit",
+    "text": "A card deposit is released five business days after return inspection."
+  },
+  "store": {
+    "title": "Return location",
+    "text": "Return a rented camera to the original pickup store."
+  },
+  "late": {
+    "title": "Late return fee",
+    "text": "A late return costs ₹300 per day."
+  },
+  "extend": {
+    "title": "Rental extension",
+    "text": "Request an extension from your account before the rental is due."
+  },
+  "damage": {
+    "title": "Damage report",
+    "text": "Report a damaged camera with photos within two hours of pickup."
+  },
+  "courier": {
+    "title": "Courier returns",
+    "text": "Only lenses can be returned by courier."
+  }
+}

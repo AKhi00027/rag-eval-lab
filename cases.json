@@ -1,0 +1,18 @@
+[
+  {"id":"Q01", "question":"How long is my camera held after the pickup notice?", "relevant":["hold"]},
+  {"id":"Q02", "question":"Which ID do I need at collection?", "relevant":["id"]},
+  {"id":"Q03", "question":"When can I cancel my reservation without a charge?", "relevant":["cancel"]},
+  {"id":"Q04", "question":"When does my cancelled booking refund reach my card?", "relevant":["refund"]},
+  {"id":"Q05", "question":"When is my deposit released after inspection?", "relevant":["deposit"]},
+  {"id":"Q06", "question":"Which shop should I take the kit back to?", "relevant":["store"]},
+  {"id":"Q07", "question":"What is the daily penalty if I am overdue?", "relevant":["late"]},
+  {"id":"Q08", "question":"Can I prolong my hire?", "relevant":["extend"]},
+  {"id":"Q09", "question":"How do I report damage to a camera?", "relevant":["damage"]},
+  {"id":"Q10", "question":"Can I post a lens back?", "relevant":["courier"]},
+  {"id":"Q11", "question":"When can I cancel without a fee and how long does a refund take?", "relevant":["cancel","refund"]},
+  {"id":"Q12", "question":"Where do I return a camera and what is the late fee?", "relevant":["store","late"]},
+  {"id":"Q13", "question":"Can I pay the security deposit in cash?", "relevant":[]},
+  {"id":"Q14", "question":"Is the late fee waived on holidays?", "relevant":[]},
+  {"id":"Q15", "question":"How much do you charge to deliver a camera?", "relevant":[]},
+  {"id":"Q16", "question":"Do you rent tripods?", "relevant":[]}
+]

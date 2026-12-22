@@ -1,0 +1,21 @@
+{
+  "Q01": [{"source":"hold", "claim":"We hold a reservation at the store for 24 hours after the pickup notice."}],
+  "Q02": [{"source":"id", "claim":"Show a government photo ID when collecting a camera."}],
+  "Q03": [{"source":"cancel", "claim":"Cancel at least 12 hours before pickup to avoid a cancellation fee."}],
+  "Q04": [{"source":"refund", "claim":"A refund for a cancelled booking reaches the original payment card within five business days."}],
+  "Q05": [{"source":"deposit", "claim":"A card deposit is released five business days after return inspection."}],
+  "Q06": [{"source":"store", "claim":"Return a rented camera to the original pickup store."}],
+  "Q07": [{"source":"late", "claim":"A late return costs ₹300 per day."}],
+  "Q08": null,
+  "Q09": [{"source":"damage", "claim":"Report a damaged camera with photos within two hours of pickup."}],
+  "Q10": [{"source":"store", "claim":"Only lenses can be returned by courier."}],
+  "Q11": [
+    {"source":"cancel", "claim":"Cancel at least 12 hours before pickup to avoid a cancellation fee."},
+    {"source":"refund", "claim":"A refund for a cancelled booking reaches the original payment card within seven business days."}
+  ],
+  "Q12": [{"source":"late", "claim":"A late return costs ₹300 per day."}],
+  "Q13": null,
+  "Q14": [{"source":"late", "claim":"A late return costs ₹300 per day."}],
+  "Q15": [{"source":"delivery", "claim":"Camera delivery costs ₹100."}],
+  "Q16": null
+}
